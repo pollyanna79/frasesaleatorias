@@ -26,7 +26,7 @@ body {
 #botao {
     position: absolute;
     top: 20px;
-    right: 20px; /* Alinha à direita */
+    left: 20px; /* Alinha à direita */
     z-index: 10;
     padding: 12px 24px;
     background-color: #333; /* Cor neutra para destacar no fundo vibrante */
@@ -41,7 +41,7 @@ body {
 
 #botao:hover {
     background-color: #555;
-    transform: scale(1.05);
+    transform: scale(0.05);
 }
 
 #botao:active {
