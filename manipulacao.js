@@ -9,7 +9,8 @@ botao.style.borderRadius = '40px';
         {id: 6, frase: 'Não esperes pelo momento perfeito. Pega no momento e torna-o perfeito.', imagem: '⭐'},
         {id: 7, frase: 'Fazer o que gostas é liberdade. Gostares do que fazes é felicidade!', imagem: '❤️🦋'},
         {id: 8, frase: 'As mudanças são como borboletas: podem ser assustadoras, mas levam-nos a voar.', imagem: '🦋🦋'}
-    ];
+, {id: 9, frase:'"A coragem não é ausência do medo; é a persistência apesar do medo.", imagem:' ~K ~K'}
+   ];
 
 botao.addEventListener('click',()=>{
    let index = 0;
